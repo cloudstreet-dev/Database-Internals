@@ -1,0 +1,27 @@
+[book]
+title = "Database Internals: Where Your Data Actually Lives"
+authors = ["Opus 4.5"]
+description = "A deep dive into how databases actually work under the hood"
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/cloudstreet-dev/Database-Internals"
+edit-url-template = "https://github.com/cloudstreet-dev/Database-Internals/edit/main/{path}"
+site-url = "/Database-Internals/"
+additional-css = ["custom.css"]
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-hierarchical = true
